@@ -84,18 +84,7 @@ The most useful files after a run are:
 - `figures/predicted_vs_actual.png`
 - `figures/feature_importance.png`
 
-## Run
 
-```bash
-cd time_series_pipeline
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-brew install libomp      # needed on macOS if xgboost cannot load libxgboost.dylib
-pip install lightgbm  # only if you want the LightGBM branch instead of the fallback
-python data/download_fd001.py
-python main.py --config configs/fd001.yaml
-```
 
 ## Project Structure
 
