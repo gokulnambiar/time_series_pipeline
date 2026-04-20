@@ -1,0 +1,5 @@
+{
+  "best_validation_model": "lightgbm",
+  "best_validation_tree_model": "lightgbm",
+  "run_dir": "/Users/gokulnambiar/Codex/time_series_pipeline/outputs"
+}

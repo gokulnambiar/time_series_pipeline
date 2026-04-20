@@ -1,0 +1,55 @@
+subset: FD001
+random_seed: 42
+validation_split_ratio: 0.2
+window_size: 30
+window_stride: 1
+rul_cap: 125
+selected_models:
+  - xgboost
+  - lightgbm
+  - cnn
+data:
+  base_dir: data
+  required_files:
+    - train_FD001.txt
+    - test_FD001.txt
+    - RUL_FD001.txt
+  download_urls:
+    - https://data.nasa.gov/docs/legacy/CMAPSSData.zip
+    - https://data.nasa.gov/download/ff5v-kuh6/application/zip
+sensor_selection:
+  variance_threshold: 1.0e-06
+  correlation_top_k: 12
+  include_operational_settings: true
+models:
+  xgboost:
+    n_estimators: 300
+    max_depth: 4
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+  lightgbm:
+    n_estimators: 300
+    learning_rate: 0.05
+    num_leaves: 31
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_lambda: 0.0
+    max_depth: -1
+  cnn:
+    epochs: 20
+    batch_size: 128
+    learning_rate: 0.001
+    weight_decay: 1.0e-04
+    hidden_channels: 32
+    kernel_size: 5
+    dropout: 0.1
+    patience: 4
+evaluation:
+  rul_bands:
+    - 30
+    - 80
+outputs:
+  base_dir: outputs
+

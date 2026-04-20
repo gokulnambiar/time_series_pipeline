@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "window_size": 30,
+  "train_units": 80,
+  "validation_units": 20,
+  "test_units": 100,
+  "checks": [
+    {
+      "name": "required_files_exist",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "train_expected_columns",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_expected_columns",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_rul_count_matches_units",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "train_no_missing_numeric_values",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_no_missing_numeric_values",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_rul_no_missing_values",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "train_cycle_monotonic",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_cycle_monotonic",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "train_unit_ids_valid",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_unit_ids_valid",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "test_rul_index_unique",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "train_validation_unit_overlap",
+      "passed": true,
+      "details": {
+        "overlap_unit_ids": []
+      }
+    },
+    {
+      "name": "test_units_handled_separately",
+      "passed": true,
+      "details": {
+        "note": "FD001 test unit identifiers are validated independently from the training split."
+      }
+    },
+    {
+      "name": "train_trajectories_long_enough",
+      "passed": true,
+      "details": {
+        "short_unit_ids": []
+      }
+    },
+    {
+      "name": "test_trajectories_long_enough",
+      "passed": true,
+      "details": {
+        "short_unit_ids": []
+      }
+    },
+    {
+      "name": "train_validation_window_overlap",
+      "passed": true,
+      "details": {
+        "overlap_unit_ids": []
+      }
+    }
+  ]
+}

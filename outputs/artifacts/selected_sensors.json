@@ -1,0 +1,103 @@
+{
+  "selected_sensors": [
+    "sensor_11",
+    "sensor_4",
+    "sensor_12",
+    "sensor_7",
+    "sensor_15",
+    "sensor_21",
+    "sensor_20",
+    "sensor_17",
+    "sensor_2",
+    "sensor_3",
+    "sensor_13",
+    "sensor_8"
+  ],
+  "removed_low_variance": [
+    "sensor_1",
+    "sensor_5",
+    "sensor_10",
+    "sensor_16",
+    "sensor_18",
+    "sensor_19"
+  ],
+  "correlation_ranking": [
+    {
+      "feature": "sensor_11",
+      "abs_correlation": 0.7790554940243619
+    },
+    {
+      "feature": "sensor_4",
+      "abs_correlation": 0.7612791543454754
+    },
+    {
+      "feature": "sensor_12",
+      "abs_correlation": 0.7544890787095297
+    },
+    {
+      "feature": "sensor_7",
+      "abs_correlation": 0.7371733238992342
+    },
+    {
+      "feature": "sensor_15",
+      "abs_correlation": 0.721575360603878
+    },
+    {
+      "feature": "sensor_21",
+      "abs_correlation": 0.7123766295514443
+    },
+    {
+      "feature": "sensor_20",
+      "abs_correlation": 0.7058715969132346
+    },
+    {
+      "feature": "sensor_17",
+      "abs_correlation": 0.6821455459542282
+    },
+    {
+      "feature": "sensor_2",
+      "abs_correlation": 0.6798574304992672
+    },
+    {
+      "feature": "sensor_3",
+      "abs_correlation": 0.6550677643249718
+    },
+    {
+      "feature": "sensor_13",
+      "abs_correlation": 0.6395748490782966
+    },
+    {
+      "feature": "sensor_8",
+      "abs_correlation": 0.6383726337582486
+    },
+    {
+      "feature": "sensor_9",
+      "abs_correlation": 0.457102431418
+    },
+    {
+      "feature": "sensor_14",
+      "abs_correlation": 0.3583853935602484
+    },
+    {
+      "feature": "sensor_6",
+      "abs_correlation": 0.11078766471808991
+    }
+  ],
+  "feature_columns": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_11",
+    "sensor_4",
+    "sensor_12",
+    "sensor_7",
+    "sensor_15",
+    "sensor_21",
+    "sensor_20",
+    "sensor_17",
+    "sensor_2",
+    "sensor_3",
+    "sensor_13",
+    "sensor_8"
+  ]
+}
